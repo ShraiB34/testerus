@@ -1,4 +1,4 @@
-<#
+﻿<#
     find-ideco.ps1 - FIND THE IDECO UTM SERVER ON THE LOCAL NETWORK
 
     Checks local adapters, gateways and DNS servers, tests the ports Ideco

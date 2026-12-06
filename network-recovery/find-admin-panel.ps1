@@ -1,4 +1,4 @@
-<#
+﻿<#
     find-admin-panel.ps1 - WHERE IS THE IDECO ADMIN CONSOLE?
 
     Checks the usual Ideco management ports on the known addresses and prints
